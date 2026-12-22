@@ -10,7 +10,18 @@ code. Single words and ordinary sentences stay plain.
 
 ## Install
 
-You need macOS 13 or later and Apple's command line tools (`xcode-select --install`).
+You need macOS 13 or later, on an Intel or Apple silicon Mac.
+
+1. Download the zip file from the [Releases page](https://github.com/chatchavan/r-highlighter/releases). It's under
+   Assets.
+2. Unzip it, move R Highlighter to Applications and open it.
+3. The app isn't notarized by Apple, so macOS may block it the first time. To allow it, go to
+   System Settings > Privacy & Security and click Open Anyway.
+4. If macOS asks about clipboard access, allow it.
+
+### Build it yourself
+
+This needs Apple's command line tools (`xcode-select --install`).
 
 ```sh
 git clone https://github.com/chatchavan/r-highlighter.git
@@ -18,11 +29,7 @@ cd r-highlighter
 ./build.sh
 ```
 
-This builds `build/R Highlighter.app` for Intel and Apple silicon and runs the automatic checks. Move the app to
-Applications and open it. If macOS asks about clipboard access, allow it.
-
-The app is signed only for local use. If you copy a built app to another Mac, macOS may block it the first time. To allow
-it, go to System Settings > Privacy & Security and click Open Anyway.
+This builds `build/R Highlighter.app` for Intel and Apple silicon and runs the automatic checks.
 
 ## Use
 

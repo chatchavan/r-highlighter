@@ -1,0 +1,18 @@
+{
+  "font": "Menlo-Regular",
+  "size": 24,
+  "sizes": [16, 18, 20, 24],
+  "colors": {
+    "plain":    "262626",
+    "comment":  "666C76",
+    "string":   "2B7A2B",
+    "number":   "A85400",
+    "constant": "A85400",
+    "keyword":  "604C9E",
+    "function": "2A5FE0",
+    "argument": "262626",
+    "operator": "535353"
+  },
+  "italic": ["comment"],
+  "bold": []
+}
